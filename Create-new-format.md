@@ -1,0 +1,55 @@
+# Create new format
+To create new format simply follow comments.
+
+:warning: In the following example we are using placeholders from [AlonsoLevels](https://alonsoaliaga.com/AlonsoLevels) and [AlonsoLeagues](https://alonsoaliaga.com/AlonsoLeagues)!
+```yaml
+Formats: #This is the main section, you don't need to create it.
+  #This identifier can be anything you want. You can only use letters and lowercase. MUST BE UNIQUE!
+  mynewformat:
+    Permission: "alonsochat.format.mynewformatpermission"
+    #This are the parts of the format. You can make only one part with plain text.
+    #However, if you want hover text, click actions and more, you need to create them here. One part per action.
+    Parts: #This of course must be "Parts"
+      rank: #You can name this identifier as you wish, must be unique. Recommended to use a name related to the content.
+        #Text of the part, this is required in all parts.
+        #PlaceholderAPI is available in all fields for text, value and hover.
+        #Native placeholders are also available:
+        # {PLAYER} - Player name.
+        Text: "&4%vault_prefix%"
+        #Section required if you want hover text.
+        Hover:
+        - "&eThis is the owner of the network!"
+        Click:
+          Type: "OPEN_URL"
+          Value: "https://alonsoaliaga.com/AlonsoChat"
+      player:
+        Text: "&4{PLAYER}"
+        Hover:
+        - "%vault_prefix% {PLAYER}"
+        - "&7Level: &8%alonsolevels_colored_level_format%"
+        - "&7Experience: &e%alonsolevels_experience%"
+        - "&7League: &e%alonsoleagues_league_display%"
+        - "&7League points: &a%alonsoleagues_points%"
+        - "&7Money: &a%vault_eco_balance% ⛃"
+        Click:
+          Type: "OPEN_URL"
+          Value: "https://alonsoaliaga.com/discord"
+      suffix:
+        Text: "%vault_suffix%"
+        Hover:
+        - "&cClick to purchase cool tags!"
+        Click:
+          Type: "OPEN_URL"
+          Value: "https://alonsoaliaga.com/plugins"
+      twopoints:
+        Text: "&7: "
+      #Placeholder {MESSAGE} will be replaced with the message being sent.
+      #PlaceholderAPI will NOT be replaced in message content, only in format parts.
+      message:
+        Text: "&6{MESSAGE}"
+```
+
+### Reload configuration
+After modifying the format as your wish, run `/alonsochat reload` to reload all formats.
+### Test your format
+Since OP players have all permissions (same with ranks with * permission), you can test the format by moving it (temporarily) above all other formats so you can test it as operator. You can also give yourself the permission for specific format and remove all permission.
