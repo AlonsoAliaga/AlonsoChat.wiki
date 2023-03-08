@@ -17,7 +17,7 @@ There is only one command: **/alonsochat**\
 ## Sub commands
 ### /alonsochat clearchat [-s]
 **Description:** Clears chat for all players. Add `-s` to not send player using the command.\
-**Permission:** alonsochat.admin (Configurable)
+**Permission:** alonsochat.staff.clearchat (Configurable)
 
 ### /alonsochat reload
 **Description:** Reload some checks. (Restart recommended)\
