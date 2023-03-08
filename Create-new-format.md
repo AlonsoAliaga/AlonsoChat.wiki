@@ -41,6 +41,15 @@ Formats: #This is the main section, you don't need to create it.
         Click:
           Type: "OPEN_URL"
           Value: "https://alonsoaliaga.com/plugins"
+       #This is an example of how to make a clickable part showing AlonsoTag (with hex support)
+       #which opens the tags menu when player clicks on it. Useful to advertise shops.
+#      suffix-tag:
+#        Text: "%alonsochat_restorehex_alonsotags_tag_chat%"
+#        Hover:
+#        - "&eClick to open tags menu!"
+#        Click:
+#          Type: "RUN_COMMAND"
+#          Value: "/alonsotags"
       twopoints:
         Text: "&7: "
       #Placeholder {MESSAGE} will be replaced with the message being sent.
