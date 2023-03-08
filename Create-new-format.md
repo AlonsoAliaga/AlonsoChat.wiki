@@ -31,6 +31,13 @@ Formats: #This is the main section, you don't need to create it.
         - "&7League: &e%alonsoleagues_league_display%"
         - "&7League points: &a%alonsoleagues_points%"
         - "&7Money: &a%vault_eco_balance% ⛃"
+        #Click types available are:
+        # OPEN_URL - Opens url
+        # RUN_COMMAND - Run command as player (Must start with slash)
+        # SUGGEST_COMMAND - Suggest command in player chat box (Must start with slash)
+        # CHAT - Send message as player
+        # SUGGEST_CHAT - Suggest text in player chat box
+        # COPY_TO_CLIPBOARD - Copy to clipboard (Available in newer versions ONLY)
         Click:
           Type: "OPEN_URL"
           Value: "https://alonsoaliaga.com/discord"
