@@ -10,6 +10,13 @@ Formats: #This is the main section, you don't need to create it.
     #This are the parts of the format. You can make only one part with plain text.
     #However, if you want hover text, click actions and more, you need to create them here. One part per action.
     Parts: #This of course must be "Parts"
+      #This is an example of the prefix for shout when range chat is enabled.
+      shout:
+        #This option makes it only appear IF the message is a shout (If Range-chat is enabled and a shout is sent)
+        Is-only-shout: true
+        Text: "&6[SHOUT] "
+        Hover:
+          - "&eThis message is a global message!"
       rank: #You can name this identifier as you wish, must be unique. Recommended to use a name related to the content.
         #Text of the part, this is required in all parts.
         #PlaceholderAPI is available in all fields for text, value and hover.
@@ -63,11 +70,34 @@ Formats: #This is the main section, you don't need to create it.
       #PlaceholderAPI will NOT be replaced in message content, only in format parts.
       message:
         Text: "&6{MESSAGE}"
+        #This is optional to "force" the text to be in gradient. It is not required. Might conflict with other colors.
+        Gradient-data:
+          #Recommended to leave this option enabled or the message might look really weird!
+          Remove-formatting: true
+          Colors: "&e-&6"
+          Additional: "&l"
 ```
 
-## Reload configuration
+# Reload configuration
 After modifying the format as your wish, run `/alonsochat reload` to reload all formats.
-## Test your format
+
+# Test your format
 Since OP players have all permissions (same with ranks with * permission), you can test the\
 format by moving it (temporarily) above all other formats so you can test it as operator.\
 You can also give yourself the permission for specific format and remove all permission.
+
+# Special tags
+> [!IMPORTANT]
+> The following flags are only available for PaperMC, not Spigot.
+
+## Head tag (Since PaperMC 1.21.9 / Adventure v4.25.0 🔰)
+> [!NOTE]
+> **Format:** `<tag:head:[playername]:[overlay]>`
+
+`[playername]` is the target player name. Can be replaced with {PLAYER} for sender name.\
+`[overlay]` is whether or not the head layer should be displayed. (The top skin from head part)
+
+> **Example:** `<tag:head:{PLAYER}>` or `<tag:head:AlonsoAliaga:true>`
+
+## Sprite tag (Since PaperMC 1.21.9 / Adventure v4.25.0 🔰)
+
