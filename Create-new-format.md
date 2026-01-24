@@ -65,8 +65,9 @@ Formats: #This is the main section, you don't need to create it.
         Text: "&6{MESSAGE}"
 ```
 
-### Reload configuration
+## Reload configuration
 After modifying the format as your wish, run `/alonsochat reload` to reload all formats.
-### Test your format
-Since OP players have all permissions (same with ranks with * permission), you can test the format by moving it (temporarily) above all other formats so you can test it as operator.\
+## Test your format
+Since OP players have all permissions (same with ranks with * permission), you can test the\
+format by moving it (temporarily) above all other formats so you can test it as operator.\
 You can also give yourself the permission for specific format and remove all permission.
