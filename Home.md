@@ -4,7 +4,7 @@
 This plugin format chat allowing you to use hover and click actions per format.\
 
 > [!IMPORTANT]
-> **Since v0.2-BETA the plugin [AlonsoLib](https://alonsoaliaga.com/AlonsoLib) is no longer required!**
+> **Since v0.2-BETA the plugin [AlonsoLib](https://alonsoaliaga.com/AlonsoLib) is no longer required when using PaperMC!**
 
 > [!WARNING]
 > ⚠️ **The version 0.1-BETA requires [AlonsoLib](https://alonsoaliaga.com/AlonsoLib) installed.** ⚠️
