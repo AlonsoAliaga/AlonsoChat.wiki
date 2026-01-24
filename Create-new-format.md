@@ -1,4 +1,12 @@
 # Create new format 🆕
+
+> [!IMPORTANT]
+> Test our new format generator powered by Gemini using AI 💡\
+> ➡️➡️➡️ [https://alonsoaliaga.com/AlonsoChat-Generator](https://alonsoaliaga.com/AlonsoChat-Generator) ⬅️⬅️⬅️\
+> It has been trained by our Team to be able to give you a working format for your server!
+> 
+> _⚠️ Make sure you test the result in your test server. Don't add it to your server without testing._
+
 To create new format simply follow comments.
 
 :warning: In the following example we are using placeholders from [AlonsoLevels](https://alonsoaliaga.com/AlonsoLevels) and [AlonsoLeagues](https://alonsoaliaga.com/AlonsoLeagues)!
@@ -109,4 +117,3 @@ This tag will display a head with texture.
 <sup>_Extracted from Adventure documentation._</sup>
 
 > **Example:** `<tag:sprite:blocks:block/stone>` or `<tag:sprite:blocks:item/emerald>`
-
