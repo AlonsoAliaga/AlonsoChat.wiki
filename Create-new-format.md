@@ -91,21 +91,22 @@ You can also give yourself the permission for specific format and remove all per
 > The following flags are only available for PaperMC, not Spigot.
 
 ## Head tag (Since PaperMC 1.21.9 / Adventure v4.25.0 🔰)
+This tag will display a head with texture.
 > [!NOTE]
-> **Format:** `<tag:head:[playername][:overlay]>`
+> **Format:** `<tag:head:[identifier][:overlay]>`
 
-`[playername]` is the target player name. Can be replaced with {PLAYER} for sender name.\
+`[identifier]` is the target player name. Can be replaced with {PLAYER} for sender name. (Supports name|uuid|texture)\
 `[overlay]` is whether or not the head layer should be displayed. (The top skin from head part)
 
 > **Example:** `<tag:head:{PLAYER}>` or `<tag:head:AlonsoAliaga:true>`
 
 ## Sprite tag (Since PaperMC 1.21.9 / Adventure v4.25.0 🔰)
 > [!NOTE]
-> **Format:** `<tag[:atlas]:[sprite]>`
+> **Format:** `<tag:[atlas]:[sprite]>`
 
 `[atlas]` is the atlas to use, e.g. minecraft:blocks.\
-`[sprite]` is the sprite to use, e.g. item/emerald.
-> _Extracted from Adventure documentation.
+`[sprite]` is the sprite to use, e.g. item/emerald.\
+<sup>_Extracted from Adventure documentation._</sup>
 
 > **Example:** `<tag:sprite:blocks:block/stone>` or `<tag:sprite:blocks:item/emerald>`
 
