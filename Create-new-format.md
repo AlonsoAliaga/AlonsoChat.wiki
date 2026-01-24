@@ -92,7 +92,7 @@ You can also give yourself the permission for specific format and remove all per
 
 ## Head tag (Since PaperMC 1.21.9 / Adventure v4.25.0 🔰)
 > [!NOTE]
-> **Format:** `<tag:head:[playername]:[overlay]>`
+> **Format:** `<tag:head:[playername][:overlay]>`
 
 `[playername]` is the target player name. Can be replaced with {PLAYER} for sender name.\
 `[overlay]` is whether or not the head layer should be displayed. (The top skin from head part)
@@ -100,4 +100,12 @@ You can also give yourself the permission for specific format and remove all per
 > **Example:** `<tag:head:{PLAYER}>` or `<tag:head:AlonsoAliaga:true>`
 
 ## Sprite tag (Since PaperMC 1.21.9 / Adventure v4.25.0 🔰)
+> [!NOTE]
+> **Format:** `<tag[:atlas]:[sprite]>`
+
+`[atlas]` is the atlas to use, e.g. minecraft:blocks.\
+`[sprite]` is the sprite to use, e.g. item/emerald.
+> _Extracted from Adventure documentation.
+
+> **Example:** `<tag:sprite:blocks:block/stone>` or `<tag:sprite:blocks:item/emerald>`
 
