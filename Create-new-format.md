@@ -100,7 +100,8 @@ You can also give yourself the permission for specific format and remove all per
 
 # Special tags 🎴
 > [!IMPORTANT]
-> The following flags are only available for PaperMC, not Spigot.
+> The following flags are only available for PaperMC, not Spigot.\
+> And only for parts that does not contain `{MESSAGE}` placeholder.
 
 ## Head tag (Since PaperMC 1.21.9 / Adventure v4.25.0 🔰)
 This tag will display a head with texture.
