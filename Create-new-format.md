@@ -9,6 +9,7 @@
 > 
 > _⚠️ Make sure you test the result in your test server. Don't add it to your server without testing._
 
+# Creating a new format 🆕
 To create new format simply follow comments.
 
 :warning: In the following example we are using placeholders from [AlonsoLevels](https://alonsoaliaga.com/AlonsoLevels) and [AlonsoLeagues](https://alonsoaliaga.com/AlonsoLeagues)!
