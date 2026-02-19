@@ -114,7 +114,7 @@ This tag will display a head with texture.
 
 ## Sprite tag (Since PaperMC 1.21.9 / Adventure v4.25.0 🔰)
 > [!NOTE]
-> **Format:** `<tag:[atlas]:[sprite]>`
+> **Format:** `<tag:sprite:[atlas]:[sprite]>`
 
 `[atlas]` is the atlas to use, e.g. minecraft:blocks.\
 `[sprite]` is the sprite to use, e.g. item/emerald.\
