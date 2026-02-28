@@ -121,4 +121,4 @@ This tag will display a head with texture.
 `[sprite]` is the sprite to use, e.g. item/emerald.\
 <sup>_Extracted from Adventure documentation._</sup>
 
-> **Example:** `<tag:sprite:blocks:block/stone>` or `<tag:sprite:blocks:item/emerald>`
+> **Example:** `<tag:sprite:blocks:block/stone>` or `<tag:sprite:\"minecraft:items\":item/emerald>`
